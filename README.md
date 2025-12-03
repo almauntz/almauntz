@@ -1,6 +1,6 @@
 # Alma Secerbegovic
 
-👋 Hi there! I'm Alma Secerbegovic, a passionate engineer and assistant professor from University of Tuzla. Welcome to my GitHub profile!
+👋 Hi there! I'm Alma Secerbegovic, an engineer and assistant professor from University of Tuzla. Welcome to my GitHub profile!
 
 ## About Me
 
